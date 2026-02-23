@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Inah's Dream Catcher</title>
+<style>
+body {
+  background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding-top: 20%;
+}
+h1 {
+  font-size: 3em;
+}
+p {
+  font-size: 1.5em;
+}
+</style>
+</head>
+<body>
+<h1>🌙 Inah's Dream Catcher 🌙</h1>
+<p>All bad dreams are caught here.</p>
+<p>Only sweet, peaceful sleep is allowed.</p>
+<p>Love, Jordan 🤍</p>
+</body>
+</html>
